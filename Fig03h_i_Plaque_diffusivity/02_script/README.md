@@ -1,6 +1,6 @@
 # Statistical analysis and plotting — Figures 3h–i
 
-The scripts read the unchanged [Imaris-derived dataset](../02_data/Plaque_diffusivity_combined_data.csv) and reproduce the plaque-level analysis. No intensity normalization or additional volume filtering is applied. The source data must contain only plaques ≥1,000 µm³.
+The scripts read the unchanged [Imaris-derived dataset](../01_data/Plaque_diffusivity_combined_data.csv) and reproduce the plaque-level analysis. No intensity normalization or additional volume filtering is applied. The source data must contain only plaques ≥1,000 µm³.
 
 ## Run the analysis
 
