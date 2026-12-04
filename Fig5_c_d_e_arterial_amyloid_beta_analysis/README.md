@@ -46,7 +46,7 @@ Marker-positive areas are measured in two dimensions. The ratios describe relati
 | [Image processing and user manual](01_image_processing/README.md) | Software requirements, image preparation, segmentation settings and step-by-step Fiji instructions |
 | [BoundingBoxer macro](01_image_processing/BoundingBoxer.ijm) | Fiji/ImageJ analysis code |
 | [Source data](02_data/) | Manuscript measurement data |
-| [Statistics and plotting](03_statistics_and_plotting/) | Statistical analysis and figure files (pending addition) |
+| [Statistics and plotting](03_plots/) | Statistical analysis and figure files (pending addition) |
 | [Example microscopy images](https://doi.org/10.17605/OSF.IO/SYZGA) | Example image data available through OSF |
 
 ## Software
