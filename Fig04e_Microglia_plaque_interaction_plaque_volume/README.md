@@ -34,7 +34,7 @@ Plaque volume and Iba1 intensity sum were compared using genotype-specific Spear
 | Resource | Contents |
 | --- | --- |
 | [Imaris analysis](01_imaris_analysis/README.md) | Surface reconstruction and intensity extraction |
-| [Source data](02_data/README.md) | Original plaque-level measurements |
-| [Statistics and plotting](03_statistics_and_plotting/README.md) | Standalone Python script and execution instructions |
-| [Reproduced Figure 4e](03_statistics_and_plotting/output/Fig4e.svg) | Scatter plot and regression lines |
-| [Statistical results](03_statistics_and_plotting/output/Fig4e_statistics.csv) | Correlations and sample counts |
+| [Source data](01_data/README.md) | Original plaque-level measurements |
+| [Statistics and plotting](02_script/README.md) | Standalone Python script and execution instructions |
+| [Reproduced Figure 4e](02_script/output/Fig4e.svg) | Scatter plot and regression lines |
+| [Statistical results](02_script/output/Fig4e_statistics.csv) | Correlations and sample counts |
