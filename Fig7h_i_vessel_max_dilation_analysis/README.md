@@ -23,16 +23,9 @@ Following cranial window implantation and intracortical AAV-syn-jGCaMP8m injecti
 
 ## Analysis workflow
 
-```mermaid
-flowchart LR
- A[Two-photon vessel recording] --> B[VasoMetrics / Fiji: FWHM diameter]
- B --> C[Diameter time series]
- C --> D[Python: baseline normalization]
- D --> E[Maximum dilation]
- D --> F[Time to peak]
- E --> G[GraphPad Prism]
- F --> G
-```
+![Conceptual workflow of simultaneous neuronal and vascular imaging and quantification of vessel dilation](workflow_figures/conceptual_workflow.svg)
+
+*Conceptual illustration of simultaneous neuronal calcium imaging and vessel diameter measurements within the same imaging field, followed by vascular response quantification. The imaging field and diameter trace are schematic, not experimental data.*
 
 VasoMetrics measures vessel diameter using fluorescence profiles across multiple perpendicular cross-lines along the vessel. The exported time series is processed using the original custom Python script, which applies a centered rolling median and normalizes diameter to the selected prestimulation baseline. Response intervals are entered manually.
 
