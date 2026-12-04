@@ -63,7 +63,8 @@ Spontaneous and stimulus-evoked neuronal calcium activity, with visualization of
 <h4><a href="Fig7_k_l_LSCI_analysis/">Figure 7k–l · Laser speckle contrast imaging</a></h4>
 Cortical perfusion analysis using the previously published investigator-independent MATLAB methodology, including functional hyperemia workflows.
 </td>
-<td valign="top"><h4><a href="Fig7h_i_vessel_max_dilation_analysis/">Figure 7h–i · Vessel dilation</a></h4>Quantification of stimulus-associated vascular diameter responses.</td>
+<td valign="top"><a href="Fig7h_i_vessel_max_dilation_analysis/"><img src="Fig7h_i_vessel_max_dilation_analysis/workflow_figures/conceptual_workflow.svg" alt="Simultaneous neuronal and vascular imaging and vessel dilation analysis" width="100%"></a>
+<h4><a href="Fig7h_i_vessel_max_dilation_analysis/">Figure 7h–i · Vessel dilation</a></h4>Quantification of stimulus-associated vascular diameter responses.</td>
 </tr>
 </table>
 
