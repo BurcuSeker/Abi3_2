@@ -81,6 +81,6 @@ The individual image CSVs were subsequently collated into an ROI-level dataset, 
 
 For measurements exported in pixel², multiply by the product of the calibrated X and Y pixel sizes (µm/pixel) to obtain µm². Do not reconvert areas already expressed in µm². The ratios are dimensionless and require a nonzero CD31 area. They quantify relative marker-positive areas, not the fraction of CD31 pixels colocalized with αSMA or Aβ.
 
-The macro exports image-level measurements; data collation, normalization and statistical analysis are subsequent steps. See [`02_data/`](../02_data/) and [`03_statistics_and_plotting/`](../03_statistics_and_plotting/) for the manuscript analysis files.
+The macro exports image-level measurements; data collation, normalization and statistical analysis are subsequent steps. See [`02_data/`](../02_data/) and [`03_plots/`](../03_plots/) for the manuscript analysis files.
 
 The supplied macro is the recovered analysis version; complete reproduction of the historical image-to-figure workflow has not yet been verified.
