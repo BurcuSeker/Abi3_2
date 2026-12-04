@@ -12,7 +12,7 @@ Methoxy-X04–positive amyloid plaques were reconstructed in three dimensions us
 
 ## Experimental image analysis
 
-![Representative Methoxy-X04 fluorescence and Imaris plaque surfaces](workflow_figures/imaris_workflow.png)
+![Representative Methoxy-X04 fluorescence and Imaris plaque surfaces](workflow_figures/plaque_imaris_annotated%20%281%29.png)
 
 *Representative experimental images from different fields of view showing Methoxy-X04 fluorescence and Imaris surface reconstruction of plaques ≥1,000 µm³. Scale bars are retained from the original images.*
 
