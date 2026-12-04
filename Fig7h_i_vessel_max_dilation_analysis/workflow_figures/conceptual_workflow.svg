@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="760" viewBox="0 0 900 760">
+<title>Simultaneous neuronal and vascular imaging and quantification of whisker-evoked dilation</title>
+<desc>Conceptual illustration, not experimental data. Green neurons and a magenta vessel in the same imaging field; perpendicular VasoMetrics measurement lines; a normalized diameter trace showing maximum dilation and time to peak; final figure outputs.</desc>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto-start-reverse"><path d="M0 0L6 3L0 6" fill="none" stroke="#64748b" stroke-width="1.2"/></marker><marker id="gold" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto-start-reverse"><path d="M0 0L6 3L0 6" fill="none" stroke="#b88637" stroke-width="1.2"/></marker><g id="neuron" stroke="#5bbd78" stroke-width="2.5" stroke-linecap="round" fill="none"><path d="M0 0L-18 -14 -29 -12 M0 0L12 -21 19 -28 M0 0L24 9 33 4 M0 0L-9 24 -19 32"/><ellipse rx="9" ry="7" fill="#59bd73" stroke="none"/></g></defs>
+<rect width="900" height="760" rx="18" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#243449">
+<rect x="22" y="16" width="856" height="260" rx="15" fill="#f3f6f9" stroke="#cbd5df"/>
+<text x="44" y="49" font-size="21" font-weight="bold">01 · Simultaneous in vivo two-photon imaging</text>
+<rect x="44" y="66" width="812" height="158" rx="10" fill="#192230"/>
+<g transform="translate(0 3)">
+<path d="M84 146 C207 105 297 166 410 146 S627 105 817 148 L817 176 C634 133 533 161 410 177 S210 137 84 177Z" fill="#aa548c"/>
+<path d="M84 161 C207 121 297 181 410 161 S627 119 817 162" fill="none" stroke="#f0ca75" stroke-width="2.5" stroke-dasharray="7 6"/>
+<g stroke="#dce4ef" stroke-width="2">
+<path d="M155 108L166 192 M245 109L234 192 M333 121L321 202 M419 117L430 200 M510 98L526 181 M608 91L611 173 M708 105L692 185"/>
+</g>
+<use href="#neuron" transform="translate(107 100) scale(.8)"/><use href="#neuron" transform="translate(279 95) scale(.8)"/><use href="#neuron" transform="translate(469 94) scale(.8)"/><use href="#neuron" transform="translate(735 96) scale(.8)"/><use href="#neuron" transform="translate(198 201) scale(.65)"/><use href="#neuron" transform="translate(570 198) scale(.7)"/><use href="#neuron" transform="translate(788 200) scale(.6)"/>
+</g>
+<circle cx="56" cy="248" r="6" fill="#59bd73"/><text x="69" y="253" font-size="15">GCaMP8m · neuronal Ca²⁺ activity</text>
+<circle cx="357" cy="248" r="6" fill="#aa548c"/><text x="370" y="253" font-size="15">Texas Red · vessel diameter</text>
+<path d="M650 238V257" stroke="#64748b" stroke-width="2"/><text x="663" y="253" font-size="15">VasoMetrics · FWHM</text>
+<path d="M450 282V309" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="22" y="317" width="856" height="292" rx="15" fill="#f3f6f9" stroke="#cbd5df"/>
+<text x="44" y="350" font-size="21" font-weight="bold">02 · Diameter time-series processing</text>
+<rect x="291" y="373" width="424" height="166" fill="#dce9ef"/>
+<path d="M109 373V539H830" fill="none" stroke="#64748b" stroke-width="1.5"/>
+<path d="M109 506H830" stroke="#94a3b8" stroke-dasharray="5 5"/>
+<text x="99" y="511" text-anchor="end" font-size="15">100%</text>
+<path d="M291 373V539 M715 373V539" stroke="#8da4b3" stroke-width="1.5" stroke-dasharray="5 5"/>
+<text x="503" y="394" text-anchor="middle" font-size="15">Whisker stimulation · 5 Hz, 20 s</text>
+<path d="M109 506L144 508 172 502 205 509 242 505 291 506 C316 505 331 479 350 447 C368 417 394 410 414 417 C464 430 492 452 541 460 S650 472 715 484 C754 500 787 506 830 506" fill="none" stroke="#268a98" stroke-width="4" stroke-linecap="round"/>
+<circle cx="402" cy="415" r="6" fill="#b88637"/>
+<path d="M402 425V501" stroke="#b88637" stroke-width="1.8" marker-start="url(#gold)" marker-end="url(#gold)"/>
+<text x="420" y="423" font-size="15" font-weight="bold">Maximum dilation</text>
+<path d="M291 550H402" stroke="#64748b" stroke-width="1.6" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<path d="M402 425V550" stroke="#64748b" stroke-width="1" stroke-dasharray="3 5" opacity=".65"/>
+<text x="346" y="572" text-anchor="middle" font-size="15">Time to peak</text>
+<text x="735" y="563" font-size="14">Time (s)</text>
+<text transform="translate(57 462) rotate(-90)" text-anchor="middle" font-size="14">Diameter (% baseline)</text>
+<path d="M450 615V640" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="22" y="648" width="856" height="96" rx="15" fill="#f3f6f9" stroke="#cbd5df"/>
+<text x="44" y="676" font-size="19" font-weight="bold">03 · Quantification of vascular responses</text>
+<rect x="44" y="689" width="394" height="40" rx="8" fill="#dcefed"/><rect x="462" y="689" width="394" height="40" rx="8" fill="#e7e8f4"/>
+<text x="241" y="714" text-anchor="middle" font-size="16"><tspan font-weight="bold">Fig. 7h</tspan> · Maximum dilation (%)</text>
+<text x="659" y="714" text-anchor="middle" font-size="16"><tspan font-weight="bold">Fig. 7i</tspan> · Time to peak (s)</text>
+</g></svg>
