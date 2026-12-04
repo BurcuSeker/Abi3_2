@@ -1,4 +1,6 @@
-# ABI3, amyloid pathology and neurovascular function
+# The microglial-expressed late-onset Alzheimer’s disease Abi3 S209F risk variant 
+impairs amyloid plaque compaction and neurovascular function 
+
 
 *Manuscript-associated analysis code, source data and scientific workflows*
 
