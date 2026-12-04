@@ -1,5 +1,7 @@
 # Vessel Diameter Analysis During Whisker Stimulation
 
+[Return to figure overview](../README.md)
+
 ## Overview
 
 This folder documents how vessel-diameter responses to whisker stimulation were measured from in vivo two-photon recordings in the ABI3 study. Neuronal calcium activity and vessel dynamics were recorded during sensory stimulation to investigate neurovascular coupling (NVC). **The script described here analyzes vessel diameter; it does not process neuronal calcium signals.**
@@ -64,7 +66,7 @@ Column names can differ between Fiji/VasoMetrics exports. **Confirm the headings
 
 **Original script (filename unchanged):**
 
-`051224_WorkingWhiskerStimScriptWithPictures_WithAverageTimetoDilation_timeto10-.py`
+[051224_WorkingWhiskerStimScriptWithPictures_WithAverageTimetoDilation_timeto10-.py](051224_WorkingWhiskerStimScriptWithPictures_WithAverageTimetoDilation_timeto10-.py)
 
 Open this script in Spyder or another Python environment and run it. It opens dialogs for selecting a CSV and entering analysis settings.
 
