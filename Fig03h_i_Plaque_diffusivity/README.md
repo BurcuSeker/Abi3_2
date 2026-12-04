@@ -31,16 +31,16 @@ Median intensity represents the 50th percentile of voxel fluorescence intensitie
 
 | Resource | Contents |
 | :--- | :--- |
-| [Source data](02_data/) | Imaris-derived plaque measurements and data description |
-| [Statistics and plotting](03_statistics_and_plotting/) | Python scripts, dependencies and execution instructions |
-| [Figure 3h](03_statistics_and_plotting/output/Fig3h.svg) | Reconstructed median-intensity plot |
-| [Figure 3i](03_statistics_and_plotting/output/Fig3i.svg) | Reconstructed maximum-intensity plot |
+| [Source data](01_data/) | Imaris-derived plaque measurements |
+| [Statistics and plotting](02_script/) | Python scripts, dependencies and execution instructions |
+| [Figure 3h](02_script/output/Fig3h.svg) | Reconstructed median-intensity plot |
+| [Figure 3i](02_script/output/Fig3i.svg) | Reconstructed maximum-intensity plot |
 
 ## Software
 
 - Imaris — 3D surface reconstruction and object-specific measurements
 - Python 3.11 (original analysis in Spyder/Anaconda) — pandas, NumPy, Matplotlib, seaborn and SciPy
 
-The supplied scripts reproduce the original pooled plaque-level statistical approach (Kolmogorov–Smirnov and two-sided Mann–Whitney U tests), without adjustment for clustering within animals. Maximum recorded intensity reaches the 16-bit ceiling in some plaques. See the [analysis documentation](03_statistics_and_plotting/README.md) for implementation details.
+The supplied scripts reproduce the original pooled plaque-level statistical approach (Kolmogorov–Smirnov and two-sided Mann–Whitney U tests), without adjustment for clustering within animals. Maximum recorded intensity reaches the 16-bit ceiling in some plaques. See the [analysis documentation](02_script/README.md) for implementation details.
 
 This page covers plaque diffusivity only; the supplementary Aβ fragmentation and volume-distribution analysis is documented separately.
