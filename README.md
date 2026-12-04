@@ -1,99 +1,83 @@
-# Abi3 manuscript
+# ABI3, amyloid pathology and neurovascular function
 
-This repository contains analysis code used for the Abi3 manuscript,
-including image-derived quantifications, data aggregation, and
-downstream analyses for main and supplementary figures.
+*Manuscript-associated analysis code, source data and scientific workflows*
 
-The code is organized primarily by figure to facilitate transparency,
-traceability, and reproducibility.
+## About the study
 
----
+This study investigates how the Alzheimer's disease-associated ABI3 risk variant alters microglia–amyloid interactions, plaque morphology, capillary gliovascular integrity and neurovascular function. Using the APPPS1 mouse model, the study integrates quantitative microscopy, in vivo functional imaging and single-nucleus RNA sequencing.
 
-## Repository structure
+<p align="center">
+  <img src="assets/abi3_study_overview.png" alt="Graphical summary of the ABI3 study" width="640">
+</p>
 
-### `code/`
+*Graphical summary of the study's findings and proposed mechanistic relationships.*
 
-Analysis scripts and pipelines organized by figure or analysis module.
+## Explore the analyses
 
-Standalone scripts (e.g. `.py`) correspond to specific main or
-supplementary figure panels. More complex analyses are contained in
-dedicated subfolders, each with its own README describing inputs,
-processing steps, and outputs.
+Select an illustration or title to open its dedicated analysis page. The workflow illustrations are schematic.
 
-Key subdirectories include:
+### Amyloid pathology and microglial interactions
 
-- `Fig5_c_d_e_arterial_amyloid_beta_analysis/`  
-  Arterial amyloid-β image analysis pipeline.
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="Fig03h_i_Plaque_diffusivity/"><img src="Fig03h_i_Plaque_diffusivity/workflow_figures/conceptual_workflow.png" alt="Plaque fluorescence intensity analysis workflow" width="100%"></a>
+<h4><a href="Fig03h_i_Plaque_diffusivity/">Figure 3h–i · Plaque diffusivity</a></h4>
+Fluorescence intensity profiling of reconstructed Methoxy-X04-positive plaques using median and maximum voxel intensities.
+</td>
+<td width="50%" valign="top">
+<a href="Fig04e_Microglia_plaque_interaction_plaque_volume/"><img src="Fig04e_Microglia_plaque_interaction_plaque_volume/workflow_figures/conceptual_workflow.png" alt="Microglial fluorescence within plaque surfaces" width="100%"></a>
+<h4><a href="Fig04e_Microglia_plaque_interaction_plaque_volume/">Figure 4e · Microglia–plaque interactions</a></h4>
+Quantification of Iba1 fluorescence within reconstructed amyloid plaque volumes and its association with plaque size.
+</td>
+</tr>
+<tr>
+<td valign="top">
+<a href="Suppl_Fig6_Plaque_fragmentation/"><img src="Suppl_Fig6_Plaque_fragmentation/workflow_figures/conceptual_workflow.png" alt="Amyloid aggregate volume distribution workflow" width="100%"></a>
+<h4><a href="Suppl_Fig6_Plaque_fragmentation/">Supplementary Figure 6 · Plaque fragmentation</a></h4>
+Volume-based classification and probability density distributions of reconstructed amyloid objects, including smaller aggregates.
+</td>
+<td></td>
+</tr>
+</table>
 
-- `Fig7_e_f_neuronal_activity_analysis/`  
-  Neuronal activity analyses associated with Figure 7e–f.
+### Vascular pathology and function
 
-- `Fig7_h_i_vessel_max_dilation_analysis/`  
-  Vessel dilation analyses.
+<table>
+<tr>
+<td valign="top">
+<a href="Fig5_c_d_e_arterial_amyloid_beta_analysis/"><img src="Fig5_c_d_e_arterial_amyloid_beta_analysis/workflow_figures/conceptual_workflow.png" alt="Arterial amyloid image analysis" width="100%"></a>
+<h4><a href="Fig5_c_d_e_arterial_amyloid_beta_analysis/">Figure 5c–e · Arterial amyloid-β</a></h4>
+Fiji/ImageJ-based quantification of vascular markers and amyloid-β within defined arterial regions.
+</td>
+<td width="50%" valign="top">
+<a href="Fig7_e_f_neuronal_activity_analysis/"><img src="Fig7_e_f_neuronal_activity_analysis/workflow_figures/conceptual_workflow.png" alt="Neuronal calcium imaging analysis workflow" width="100%"></a>
+<h4><a href="Fig7_e_f_neuronal_activity_analysis/">Figure 7e–f · Neuronal calcium activity</a></h4>
+Spontaneous and stimulus-evoked neuronal calcium activity, with visualization of accompanying vascular diameter responses.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="Fig7_k_l_LSCI_analysis/"><img src="Fig7_k_l_LSCI_analysis/workflow_figures/automatic_detection.png" alt="Automated detection of perfusion responses" width="100%"></a>
+<h4><a href="Fig7_k_l_LSCI_analysis/">Figure 7k–l · Laser speckle contrast imaging</a></h4>
+Cortical perfusion analysis using the previously published investigator-independent MATLAB methodology, including functional hyperemia workflows.
+</td>
+<td valign="top"><h4><a href="Fig7_h_i_vessel_max_dilation_analysis/">Figure 7h–i · Vessel dilation</a></h4>Quantification of stimulus-associated vascular diameter responses.</td>
+</tr>
+</table>
 
-- `Fig7_k_l_LSCI_analysis/`  
-  Laser speckle contrast imaging (LSCI) analyses.
+### Molecular profiling
 
-Additional figure-specific analyses are implemented as standalone Python
-scripts within this directory.
+**[Single-nucleus RNA sequencing (snRNA-seq)](snRNAseq/)** — Brain cell populations and genotype-associated transcriptional changes.
 
-A brief overview of the code directory is provided in:
-- `code/README.md`
-- `code/README.txt`
+## Data and code availability
 
----
+- [Compiled source data](all_data/) — data tables for main and supplementary figures.
+- [Open Science Framework (OSF)](https://doi.org/10.17605/OSF.IO/SYZGA) — externally hosted example recordings and imaging data.
+- Figure-specific folders above — source measurements, analysis scripts, software requirements and instructions.
 
-### `data/`
+Start with the README in the relevant analysis folder. Reproducibility scope, external dependencies and any limitations are documented within each workflow.
 
-This directory contains compiled data tables used for downstream
-analysis and figure generation.
+## Citation and contact
 
-- `Abi3_data_collate_main_figures.xlsx`  
-  Compiled data for main figures.
-
-- `Suppl_data.xlsx`  
-  Compiled data for supplementary figures.
-
-Raw imaging data are not stored in this repository due to size
-constraints.
-
----
-
-### `Abi3_github.Rproj`
-
-R project file used for project organization and environment management.
-
----
-
-### `README.md`
-
-This file. Provides a high-level overview of the repository.
-
----
-
-## Data availability
-
-Raw and large imaging datasets associated with this manuscript are
-hosted externally due to size limitations.
-
-Links to external data repositories (e.g. OSF) are provided in the
-manuscript and, where relevant, in subfolder-level README files within
-the `code/` directory.
-
----
-
-## Reproducibility notes
-
-- Analyses were developed using Python-based workflows and
-  image-processing tools (e.g. Fiji / ImageJ where applicable).
-- Figure-specific subfolders contain detailed documentation describing
-  required inputs and expected outputs.
-- Users are encouraged to begin with the README files located in each
-  analysis subdirectory.
-
----
-
-## Contact
-
-For questions related to the analysis or code organization, please
-contact the manuscript authors.
+Please cite the associated ABI3 manuscript when using the study-specific data or code. Methodological references and software attribution are provided in the respective analysis folders. For questions, please contact the manuscript authors.

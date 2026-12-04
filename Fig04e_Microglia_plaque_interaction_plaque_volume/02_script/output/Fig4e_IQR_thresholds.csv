@@ -1,0 +1,5 @@
+Group,variable,lower,upper,excluded
+APP/PS1_12m old,Volume,-11133.518750000003,23255.07125,64
+APP/PS1_12m old,Intensity_Sum,-1448483125.0,3205869875.0,46
+Abi3(het)_APP/PS1_12m old,Volume,-11441.587499999998,23458.792499999996,114
+Abi3(het)_APP/PS1_12m old,Intensity_Sum,-991915625.0,2226141375.0,80

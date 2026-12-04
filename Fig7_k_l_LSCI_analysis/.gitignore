@@ -1,0 +1,16 @@
+# Local recordings and generated analysis artifacts
+*.dat
+*.asv
+*.bak
+*.tmp
+.DS_Store
+/results/
+/data/**/*.mat
+/data/**/*.fig
+/data/**/*_ROI.mat
+/data/**/*_results_realigned_*.png
+/data/**/*_realignment_QC.png
+/data/subjects.xlsx
+/data/subjects_rnd.xlsx
+/data/subjects_withQC.xlsx
+# Workflow figures and documentation are intentionally tracked.

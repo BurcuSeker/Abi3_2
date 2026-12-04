@@ -1,0 +1,3 @@
+group,n_valid,n_histogram_range,n_below_200,n_200_to_1000_inclusive,percent_200_to_1000_inclusive,n_le_1000,n_gt_1000
+Abi3+/+;APPPS1,27202,27202,24989,1308,4.8084699654437175,26297,905
+Abi3KI/+;APPPS1,30583,30583,27502,1962,6.415328777425367,29464,1119
