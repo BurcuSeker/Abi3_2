@@ -1,15 +1,19 @@
-# Figure 8h–i — Vessel Dilation Data
+# Figure 7h–i — Vessel Dilation Data
 
-This folder contains the numerical data used to generate Figures 8h and 8i of the ABI3 manuscript.
+This folder contains the numerical data used to generate Figures 7h and 7i of the ABI3 manuscript.
 
 Vessel diameter changes during whisker stimulation were measured from in vivo two-photon microscopy recordings using **VasoMetrics in Fiji/ImageJ**. The resulting diameter measurements were processed using Python to calculate the vessel responses.
 
+[Return to figure overview](../README.md)
+
 ## Data Files
+
+The CSV filenames retain the earlier figure numbering.
 
 | File | Measurement |
 |---|---|
-| `Fig8h_max_vessel_dilation_percent.csv` | Maximum vessel dilation (%) during whisker stimulation |
-| `Fig8i_time_to_peak_dilation_seconds.csv` | Time required to reach maximum vessel dilation (seconds) |
+| [Fig8h_max_vessel_dilation_percent.csv](Fig8h_max_vessel_dilation_percent.csv) | Maximum vessel dilation (%) during whisker stimulation |
+| [Fig8i_time_to_peak_dilation_seconds.csv](Fig8i_time_to_peak_dilation_seconds.csv) | Time required to reach maximum vessel dilation (seconds) |
 
 Both datasets contain measurements from three experimental groups:
 
@@ -28,7 +32,7 @@ The number of measurements per group is 15, 16, and 13, respectively.
 
 The CSV files were exported from the Excel datasets used for the manuscript figures. **The plotted numerical values were preserved without modification.**
 
-Details of the image-processing and Python analysis are provided in the [01_image_processing](../01_image_processing/) folder.
+Details of the image-processing and Python analysis are provided in the [01_preprocessing](../01_preprocessing/) folder.
 
 Statistical methods are described in the accompanying manuscript.
 
