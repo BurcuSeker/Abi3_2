@@ -61,8 +61,6 @@ Rscript scripts/01_DESeq2_fgsea_NoMitoGenes.R
 Rscript scripts/02_Astrocyte_filtered_DESeq2_fgsea.R
 ```
 
-Needs substantial RAM (the full object is loaded and `JoinLayers` is applied); we ran it on a cluster node.
-
 ## Required packages
 
 R 4.5.2. Versions below are from the cluster R library used for the analysis (Seurat, DESeq2, fgsea match the manuscript Methods).
@@ -88,4 +86,4 @@ annotated object used by `00`, `00a` and `01`.
 
 ## Data
 
-The input Seurat objects and raw sequencing data are too large for GitHub and are not included in this repository.
+Raw sequencing data can be found in the GEO repository under accession number GSE359479 once the files are made publicly available (upon publication). 
